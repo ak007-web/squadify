@@ -530,7 +530,7 @@ FROM teams t
 JOIN users u ON u.id = t.user_id
 LEFT JOIN players p ON p.team_id = t.id
 {where}
-GROUP BY t.id
+GROUP BY t.id, t.user_id, t.team_name, t.purse, t.status, u.name, u.phone
 ORDER BY LOWER(t.team_name)
 """
 
