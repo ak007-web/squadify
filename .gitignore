@@ -1,0 +1,10 @@
+.secret_key
+.env
+.env.*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
+__pycache__/
+*.py[cod]
+/supabase/
